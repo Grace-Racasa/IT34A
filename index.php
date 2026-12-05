@@ -65,24 +65,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
     <?php if ($error): ?>
         <p><?= htmlspecialchars($error) ?></p>
     <?php endif; ?>
-
-    <h1>User Login</h1>
-    <form method="POST">
-        <input type="hidden" name="csrf_token" value="<?= htmlspecialchars(generateCsrfToken()) ?>" >
-        <label> Username or email</label>
-        <input type="text"
-               name="login"
-               required
-        >
-        <br>
-        <label>Password</label>
-        <input type="password"
-               name="password"
-               required
-        >
-        <br>
-        <button type="submit">Sign In</button>
-    </form>
+    
     <!-- Your existing form -->
     <h1>User Login</h1>
     <form method="POST">
